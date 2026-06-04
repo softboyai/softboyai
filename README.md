@@ -1,23 +1,46 @@
+## Hi, I'm Kamanzi 👋
 
+I'm a web developer based in Kigali, Rwanda.
+I build fast, conversion-focused websites for hotels,
+NGOs, schools, and growing businesses.
 
-I'm Kamanzi Jean marie vianney - Web Developer
+I also run **NovaCore Hub** — a digital skills training
+hub where students learn by working on real projects.
 
-Welcome to my GitHub! I’m a web developer with experience in both front-end and back-end technologies. I specialize in HTML, CSS, JavaScript, Python, and frameworks like Flask and React. I enjoy building functional, user-friendly web applications and am always eager to learn and grow.
+---
 
-## 🔧 Technologies & Tools
-- **Languages:** HTML, CSS, JavaScript,React.js, PHP,  Python
-- **Frameworks:** Flask, React
-- **Tools:** Git, GitHub, Visual Studio Code
+### 🔧 What I Work With
 
-## 🚀 Projects
-Here are a few projects I’ve worked on:
-- **eCommerce Platform** - A fully functional eCommerce platform with features like user authentication, product management, and secure checkout.
-- **Recipe Finder App** - An app that helps users find recipes based on ingredients they have at home.
-- **Imanzi AI Solutions Website** - A website for my AI agency, showcasing services related to AI chatbots, agents, and solutions.
-- **Portfolio Website** - A personal website that highlights my skills, projects, and accomplishments.
+- **Frontend:** HTML, CSS, JavaScript, React.js
+- **Backend:** Python, Flask, PHP
+- **Other:** SEO, Git, GitHub, VS Code, AI Tools
 
-## 🌱 I'm currently learning
-- Enhancing my Python and React skills.
+---
 
-## 📫 Get in Touch
-Feel free to check out my projects, and reach out if you want to collaborate or have any questions
+### 🚀 Projects I've Built
+
+| Project | What it is | Link |
+|---|---|---|
+| Pili Pili Boutique Hotel | Hotel website with direct booking & SEO | [pilipilirwanda.rw](https://pilipilirwanda.rw) |
+| NovaCore Hub | Digital skills training platform | [novacorehub.com](https://novacorehub.com) |
+| Big Data Factory Merit | Tech training school website | [bigdatafactorymerit.com](https://bigdatafactorymerit.com) |
+| Hope Vision Training Center | Bilingual vocational school site | [hopevisiontrainingcenter.rw](https://www.hopevisiontrainingcenter.rw) |
+| KNG Company Ltd | Consultancy multi-page website | [kngconsult.netlify.app](https://kngconsult.netlify.app) |
+
+---
+
+### 🌱 Currently Learning
+
+- Advanced React patterns
+- Next.js & modern deployment
+- AI integrations in web apps
+
+---
+
+### 📫 Reach Me
+
+- 🌐 Portfolio: [jmkamanzi.com](https://jmkamanzi.com)
+- 💼 NovaCore Hub: [novacorehub.com](https://novacorehub.com)
+- 💬 WhatsApp: +250 787 878 745
+- 📧 hello@jmkamanzi.com
+- 🔗 [LinkedIn](https://linkedin.com/in/jean-marie-vianney-kamanzi-5a9140374)
