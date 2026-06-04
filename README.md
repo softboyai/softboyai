@@ -1,46 +1,46 @@
-## Hi, I'm Kamanzi 👋
+# Jean Marie Vianney Kamanzi
 
-I'm a web developer based in Kigali, Rwanda.
-I build fast, conversion-focused websites for hotels,
-NGOs, schools, and growing businesses.
+Web Developer based in Kigali, Rwanda.
 
-I also run **NovaCore Hub** — a digital skills training
-hub where students learn by working on real projects.
-
----
-
-### 🔧 What I Work With
-
-- **Frontend:** HTML, CSS, JavaScript, React.js
-- **Backend:** Python, Flask, PHP
-- **Other:** SEO, Git, GitHub, VS Code, AI Tools
+I build fast, conversion-focused websites for hotels, NGOs, schools,
+and growing businesses. I also run NovaCore Hub — a digital skills
+training hub where students learn by working on real client projects.
 
 ---
 
-### 🚀 Projects I've Built
+### Languages
 
-| Project | What it is | Link |
+JavaScript · Python · PHP
+
+### Frameworks & Tools
+
+React · Next.js · Tailwind CSS · Flask · Git · GitHub · VS Code
+
+---
+
+### Projects
+
+| Project | Description | Link |
 |---|---|---|
-| Pili Pili Boutique Hotel | Hotel website with direct booking & SEO | [pilipilirwanda.rw](https://pilipilirwanda.rw) |
-| NovaCore Hub | Digital skills training platform | [novacorehub.com](https://novacorehub.com) |
-| Big Data Factory Merit | Tech training school website | [bigdatafactorymerit.com](https://bigdatafactorymerit.com) |
-| Hope Vision Training Center | Bilingual vocational school site | [hopevisiontrainingcenter.rw](https://www.hopevisiontrainingcenter.rw) |
-| KNG Company Ltd | Consultancy multi-page website | [kngconsult.netlify.app](https://kngconsult.netlify.app) |
+| Pili Pili Boutique Hotel | Hotel website with direct booking and SEO | pilipilirwanda.rw |
+| NovaCore Hub | Digital skills training platform | novacorehub.com |
+| Big Data Factory Merit | Tech training school website | bigdatafactorymerit.com |
+| Hope Vision Training Center | Bilingual vocational school site | hopevisiontrainingcenter.rw |
+| KNG Company Ltd | Multi-page consultancy website | kngconsult.netlify.app |
 
 ---
 
-### 🌱 Currently Learning
+### Currently Learning
 
-- Advanced React patterns
-- Next.js & modern deployment
-- AI integrations in web apps
+Next.js advanced patterns · AI integrations · Modern deployment
 
 ---
 
-### 📫 Reach Me
+### Contact
 
-- 🌐 Portfolio: [jmkamanzi.com](https://jmkamanzi.com)
-- 💼 NovaCore Hub: [novacorehub.com](https://novacorehub.com)
-- 💬 WhatsApp: +250 787 878 745
-- 📧 hello@jmkamanzi.com
-- 🔗 [LinkedIn](https://linkedin.com/in/jean-marie-vianney-kamanzi-5a9140374)
+Portfolio: jmkamanzi.com
+NovaCore Hub: novacorehub.com
+Email: hello@jmkamanzi.com
+WhatsApp: +250 787 878 745
+LinkedIn: linkedin.com/in/jean-marie-vianney-kamanzi-5a9140374
+    
